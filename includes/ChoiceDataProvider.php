@@ -221,6 +221,7 @@ class ChoiceDataProvider {
 				'notices.not_geo' => 1,
 				'notices.not_id' => array_keys( $choices )
 			] )
+			->orderBy( 'notice_countries.nc_country' )
 			->caller( __METHOD__ )
 			->fetchResultSet();
 
@@ -253,13 +254,6 @@ class ChoiceDataProvider {
 			$choices[$dbRow->not_id]['regions'][] = $dbRow->nr_region;
 		}
 
-		// FIXME: looks like this is only sorting the last banner's list!
-		// @phan-suppress-next-line PhanPossiblyUndeclaredVariable
-		if ( isset( $choices[$dbRow->not_id]['countries'] ) ) {
-			// @phan-suppress-next-line PhanPossiblyUndeclaredVariable
-			sort( $choices[$dbRow->not_id]['countries'] );
-		}
-
 		// Add campaign-associated mixins to the data structure
 		$mixins = Campaign::getCompactCampaignMixins(
 			array_map( static fn ( $campaignInfo ) => $campaignInfo['name'], $choices )
@@ -280,6 +274,7 @@ class ChoiceDataProvider {
 			->where( [
 				'template_devices.tmp_id' => $bannerIds
 			] )
+			->orderBy( 'known_devices.dev_name' )
 			->caller( __METHOD__ )
 			->fetchResultSet();
 
@@ -299,11 +294,6 @@ class ChoiceDataProvider {
 					$choices[$campaignId]['banners'][$assignmentKey]['devices'][] =
 						$dbRow->dev_name;
 				}
-
-				// Ensure consistent ordering (see comment below)
-				// FIXME: only sorting list for last assignmentKey?
-				// @phan-suppress-next-line PhanTypeArraySuspiciousNullable,PhanPossiblyUndeclaredVariable
-				sort( $choices[$campaignId]['banners'][$assignmentKey]['devices'] );
 			}
 		}
 
