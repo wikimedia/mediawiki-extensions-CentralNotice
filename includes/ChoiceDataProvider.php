@@ -245,6 +245,7 @@ class ChoiceDataProvider {
 				'notices.not_geo' => 1,
 				'notices.not_id' => array_keys( $choices )
 			] )
+			->orderBy( 'notice_regions.nr_region' )
 			->caller( __METHOD__ )
 			->fetchResultSet();
 
