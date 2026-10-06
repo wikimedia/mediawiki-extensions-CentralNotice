@@ -284,49 +284,34 @@
 				return;
 			}
 
-			// Load needed resources
+			// URL param bannerHistoryLogRate can override rate, for debugging
+			const rateParam = mw.util.getParamValue( 'bannerHistoryLogRate' ),
+				rate = rateParam !== null ?
+					parseFloat( rateParam ) : mixinParams.rate;
 
-			// Note: we don't set the following up as RL dependencies because a
-			// lot of campaign filtering happens on the client, so many users
-			// see campaigns in choiceData that don't target them. If any of
-			// those campaigns were to use this mixin, all those users would
-			// needlessly get these dependencies. Also, they're not needed right
-			// away.
+			// We send back the temporary ID for all logs.
+			bhLogger.id = mw.user.generateRandomSessionId();
 
-			mw.loader.using( [
-				'mediawiki.util',
-				'mediawiki.user'
-			] ).done( () => {
-				// URL param bannerHistoryLogRate can override rate, for debugging
-				const rateParam = mw.util.getParamValue( 'bannerHistoryLogRate' ),
-					rate = rateParam !== null ?
-						parseFloat( rateParam ) : mixinParams.rate;
+			// Send a sample to the server
+			if ( Math.random() < rate ) {
 
-				// We send back the temporary ID for all logs.
-				bhLogger.id = mw.user.generateRandomSessionId();
+				sendLog( makeEventLoggingData( rate ) ).always( () => {
 
-				// Send a sample to the server
-				if ( Math.random() < rate ) {
+					inSample = true;
+					logSent = true;
 
-					sendLog( makeEventLoggingData( rate ) ).always( () => {
-
-						inSample = true;
-						logSent = true;
-
-						// By resolving only after sampling and possibly
-						// sending the log, we ensure that a sampled log
-						// would be sent first. That simplifies the logic
-						// for whether to send in other circumstances.
-						readyToLogDeferredObj.resolve();
-					} );
-
-				} else {
-
-					// If not in the sample, ready right away
+					// By resolving only after sampling and possibly
+					// sending the log, we ensure that a sampled log
+					// would be sent first. That simplifies the logic
+					// for whether to send in other circumstances.
 					readyToLogDeferredObj.resolve();
-				}
+				} );
 
-			} );
+			} else {
+
+				// If not in the sample, ready right away
+				readyToLogDeferredObj.resolve();
+			}
 		} );
 	} );
 
