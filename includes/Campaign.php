@@ -40,9 +40,6 @@ class Campaign {
 	/** @var int The number of buckets in this campaign */
 	private $buckets = null;
 
-	/** @var int */
-	private $throttle = null;
-
 	/**
 	 * Construct a lazily loaded CentralNotice campaign object
 	 *
@@ -231,7 +228,6 @@ class Campaign {
 				'not_archived',
 				'not_geo',
 				'not_buckets',
-				'not_throttle',
 			] )
 			->from( 'cn_notices' )
 			->where( $selector )
@@ -248,7 +244,6 @@ class Campaign {
 			$this->archived = (bool)$row->not_archived;
 			$this->geotargeted = (bool)$row->not_geo;
 			$this->buckets = (int)$row->not_buckets;
-			$this->throttle = (int)$row->not_throttle;
 		} else {
 			throw new CampaignExistenceException(
 				"Campaign could not be retrieved from database " .
