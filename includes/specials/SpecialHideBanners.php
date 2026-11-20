@@ -54,10 +54,6 @@ class SpecialHideBanners extends UnlistedSpecialPage {
 	 * @param string $reason
 	 */
 	private function setHideCookie( $category, $duration, $reason ) {
-		if ( defined( 'MW_PHPUNIT_TEST' ) ) {
-			// Cookies are no-ops in tests, avoid "Headers already sent" warnings.
-			return;
-		}
 		$category = mb_substr( $category, 0, self::MAX_FIELD_LENGTH );
 		$reason = mb_substr( $reason, 0, self::MAX_FIELD_LENGTH );
 		$created = time();
@@ -73,16 +69,17 @@ class SpecialHideBanners extends UnlistedSpecialPage {
 		} else {
 			$cookieDomain = $this->getConfig()->get( 'NoticeCookieDomain' );
 		}
-		setcookie(
+		$this->getRequest()->response()->setCookie(
 			"centralnotice_hide_{$category}",
 			json_encode( $value ),
+			$exp,
 			[
-				'expires' => $exp,
+				'prefix' => '',
 				'path' => '/',
 				'domain' => $cookieDomain,
 				'secure' => true,
-				'httponly' => false,
-				'samesite' => 'None',
+				'httpOnly' => false,
+				'sameSite' => 'None',
 			]
 		);
 	}
