@@ -4,6 +4,7 @@ use MediaWiki\Html\Html;
 use MediaWiki\Json\FormatJson;
 use MediaWiki\SpecialPage\UnlistedSpecialPage;
 use Wikimedia\Http\HttpHeader;
+use Wikimedia\Timestamp\TimestampFormat;
 
 /**
  * Renders banner contents as jsonp.
@@ -196,7 +197,7 @@ class SpecialBannerLoader extends UnlistedSpecialPage {
 			// campaign might just have been updated and there is a normal caching lag for
 			// the data about campaigns sent to browsers.
 			$endTimePlusLeeway = wfTimestamp(
-				TS_UNIX,
+				TimestampFormat::UNIX,
 				(int)$campaign->getEndTime()->getTimestamp() + self::CAMPAIGN_STALENESS_LEEWAY
 			);
 

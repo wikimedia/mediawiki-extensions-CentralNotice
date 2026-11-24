@@ -3,6 +3,7 @@
 use MediaWiki\MediaWikiServices;
 use Wikimedia\ObjectCache\WANObjectCache;
 use Wikimedia\Rdbms\IReadableDatabase;
+use Wikimedia\Timestamp\TimestampFormat;
 
 /**
  * Provides a set of campaign and banner choices based on allocations for a
@@ -167,8 +168,8 @@ class ChoiceDataProvider {
 			if ( !isset( $choices[$campaignId] ) ) {
 				$choices[$campaignId] = [
 					'name' => $campaignName,
-					'start' => intval( wfTimestamp( TS_UNIX, $dbRow->not_start ) ),
-					'end' => intval( wfTimestamp( TS_UNIX, $dbRow->not_end ) ),
+					'start' => intval( wfTimestamp( TimestampFormat::UNIX, $dbRow->not_start ) ),
+					'end' => intval( wfTimestamp( TimestampFormat::UNIX, $dbRow->not_end ) ),
 					'preferred' => intval( $dbRow->not_preferred ),
 					'throttle' => intval( $dbRow->not_throttle ),
 					'bucket_count' => intval( $dbRow->not_buckets ),

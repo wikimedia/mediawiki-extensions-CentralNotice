@@ -4,6 +4,7 @@ use MediaWiki\Html\Html;
 use MediaWiki\Pager\TablePager;
 use Wikimedia\Rdbms\IDatabase;
 use Wikimedia\Rdbms\IResultWrapper;
+use Wikimedia\Timestamp\TimestampFormat;
 
 /**
  * A pager for viewing lists of CentralNotice campaigns. Optionally allows
@@ -248,7 +249,7 @@ class CNCampaignPager extends TablePager {
 
 			case 'not_start':
 			case 'not_end':
-				return date( '<\b>Y-m-d</\b> H:i', (int)wfTimestamp( TS_UNIX, $value ) );
+				return date( '<\b>Y-m-d</\b> H:i', (int)wfTimestamp( TimestampFormat::UNIX, $value ) );
 
 			// Note: Names of controls and data attributes must coordinate with
 			// ext.centralNotice.adminUi.campaignPager.js
@@ -327,8 +328,8 @@ class CNCampaignPager extends TablePager {
 		$enabled = (bool)$row->not_enabled;
 
 		$now = wfTimestamp();
-		$started = $now >= wfTimestamp( TS_UNIX, $row->not_start );
-		$notEnded = $now <= wfTimestamp( TS_UNIX, $row->not_end );
+		$started = $now >= wfTimestamp( TimestampFormat::UNIX, $row->not_start );
+		$notEnded = $now <= wfTimestamp( TimestampFormat::UNIX, $row->not_end );
 
 		$cssClass = parent::getRowClass( $row );
 

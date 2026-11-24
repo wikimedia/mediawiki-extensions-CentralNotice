@@ -12,6 +12,7 @@ use MediaWiki\Request\WebRequest;
 use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\SpecialPage\UnlistedSpecialPage;
 use MediaWiki\Xml\XmlSelect;
+use Wikimedia\Timestamp\TimestampFormat;
 
 class CentralNotice extends UnlistedSpecialPage {
 
@@ -268,7 +269,7 @@ class CentralNotice extends UnlistedSpecialPage {
 			if ( $timestamp === -1 ) {
 				$ts = '';
 			} else {
-				$ts = wfTimestamp( TS_MW, $timestamp );
+				$ts = wfTimestamp( TimestampFormat::MW, $timestamp );
 			}
 
 			$out = Html::element( 'input',
@@ -323,7 +324,7 @@ class CentralNotice extends UnlistedSpecialPage {
 			$hours = $this->paddedRange( 0, 23 );
 
 			// Normalize timestamp format...
-			$ts = wfTimestamp( TS_MW, $timestamp );
+			$ts = wfTimestamp( TimestampFormat::MW, $timestamp );
 
 			$fields = [
 				[ "hour", "centralnotice-hours", $hours, substr( $ts, 8, 2 ) ],

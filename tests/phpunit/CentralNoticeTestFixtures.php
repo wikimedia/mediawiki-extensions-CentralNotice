@@ -2,6 +2,7 @@
 
 use MediaWiki\Json\FormatJson;
 use MediaWiki\User\User;
+use Wikimedia\Timestamp\TimestampFormat;
 
 class CentralNoticeTestFixtures {
 	private const FIXTURE_RELATIVE_PATH = 'data/AllocationsFixtures.json';
@@ -20,7 +21,7 @@ class CentralNoticeTestFixtures {
 		static::$defaultCampaign = [
 			'enabled' => 1,
 			// inclusive comparison is used, so this does not cause a race condition.
-			'startTs' => wfTimestamp( TS_MW ),
+			'startTs' => wfTimestamp( TimestampFormat::MW ),
 			'projects' => [ self::getDefaultProject() ],
 			'languages' => [ self::getDefaultLanguage() ],
 			'preferred' => CentralNotice::NORMAL_PRIORITY,
@@ -134,13 +135,13 @@ class CentralNoticeTestFixtures {
 				$now, $campaign['start_days_from_now']
 			);
 
-			$campaign['startTs'] = wfTimestamp( TS_MW, $start );
+			$campaign['startTs'] = wfTimestamp( TimestampFormat::MW, $start );
 
 			$end = self::makeTimestamp(
 				$now, $campaign['end_days_from_now']
 			);
 
-			$campaign['endTs'] = wfTimestamp( TS_MW, $end );
+			$campaign['endTs'] = wfTimestamp( TimestampFormat::MW, $end );
 		}
 
 		foreach ( $testCase['contexts_and_outputs'] as &$context_and_output ) {

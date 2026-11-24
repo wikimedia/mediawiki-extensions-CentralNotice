@@ -2,6 +2,7 @@
 
 use MediaWiki\Maintenance\Maintenance;
 use MediaWiki\User\User;
+use Wikimedia\Timestamp\TimestampFormat;
 
 // @codeCoverageIgnoreStart
 $IP = getenv( 'MW_INSTALL_PATH' );
@@ -53,7 +54,7 @@ class SeedTestData extends Maintenance {
 			Campaign::addCampaign(
 				noticeName: 'TestCampaign',
 				enabled: true,
-				startTs: wfTimestamp( TS_MW ),
+				startTs: wfTimestamp( TimestampFormat::MW ),
 				projects: [ 'wikipedia' ],
 				project_languages: [ 'en' ],
 				geotargeted: false,

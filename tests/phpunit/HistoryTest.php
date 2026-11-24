@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\User\User;
+use Wikimedia\Timestamp\TimestampFormat;
 
 /**
  * @group CentralNotice
@@ -42,7 +43,7 @@ class HistoryTest extends MediaWikiIntegrationTestCase {
 				]
 			] );
 
-		$made_by_ts = wfTimestamp( TS_MW );
+		$made_by_ts = wfTimestamp( TimestampFormat::MW );
 		$this->assertCount( 1, Campaign::getHistoricalCampaigns( $made_by_ts ) );
 
 		$initialSettings = Campaign::getCampaignSettings(
@@ -68,7 +69,7 @@ class HistoryTest extends MediaWikiIntegrationTestCase {
 			$newSettings
 		);
 
-		$modified_ts = wfTimestamp( TS_MW );
+		$modified_ts = wfTimestamp( TimestampFormat::MW );
 		$this->assertCount( 0, Campaign::getHistoricalCampaigns( $modified_ts ) );
 	}
 }

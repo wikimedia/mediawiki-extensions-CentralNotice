@@ -8,6 +8,7 @@ use MediaWiki\User\User;
 use MediaWiki\Utils\MWTimestamp;
 use Wikimedia\Rdbms\IReadableDatabase;
 use Wikimedia\Rdbms\SelectQueryBuilder;
+use Wikimedia\Timestamp\TimestampFormat;
 
 class Campaign {
 
@@ -828,8 +829,8 @@ class Campaign {
 		$dbw = CNDatabase::getPrimaryDb();
 		$dbw->startAtomic( __METHOD__ );
 
-		$endTime = strtotime( '+1 hour', (int)wfTimestamp( TS_UNIX, $startTs ) );
-		$endTs = wfTimestamp( TS_MW, $endTime );
+		$endTime = strtotime( '+1 hour', (int)wfTimestamp( TimestampFormat::UNIX, $startTs ) );
+		$endTs = wfTimestamp( TimestampFormat::MW, $endTime );
 
 		$dbw->newInsertQueryBuilder()
 			->insertInto( 'cn_notices' )
