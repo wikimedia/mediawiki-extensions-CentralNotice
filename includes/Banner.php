@@ -555,7 +555,7 @@ class Banner {
 	 * @param array $mixins Names of mixins to enable on this banner. Valid values
 	 * come from $wgCentralNoticeBannerMixins.
 	 *
-	 * @throws RangeException
+	 * @throws InvalidArgumentException
 	 * @return $this
 	 */
 	public function setMixins( $mixins ): self {
@@ -573,7 +573,7 @@ class Banner {
 		$this->mixins = [];
 		foreach ( $mixins as $mixin ) {
 			if ( !array_key_exists( $mixin, $wgCentralNoticeBannerMixins ) ) {
-				throw new RangeException( "Mixin does not exist: {$mixin}" );
+				throw new InvalidArgumentException( "Mixin does not exist: {$mixin}" );
 			}
 			$this->mixins[$mixin] = $wgCentralNoticeBannerMixins[$mixin];
 		}
@@ -1339,12 +1339,12 @@ class Banner {
 	 * @param bool $fromPrimary Whether to get the Banner Settings from the Primary DB
 	 *
 	 * @return array an array of banner settings
-	 * @throws RangeException
+	 * @throws BannerExistenceException
 	 */
 	public static function getBannerSettings( string $bannerName, bool $detailed = true, bool $fromPrimary = false ) {
 		$banner = self::fromName( $bannerName );
 		if ( !$banner->exists( $fromPrimary ) ) {
-			throw new RangeException( "Banner doesn't exist!" );
+			throw new BannerExistenceException( "Banner doesn't exist!" );
 		}
 
 		$details = [

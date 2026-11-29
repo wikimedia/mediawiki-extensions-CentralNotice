@@ -1280,13 +1280,13 @@ class Campaign {
 	 * @param int $settingValue Value to use
 	 * @param int $max The max that the value can take, default 1
 	 * @param int $min The min that the value can take, default 0
-	 * @throws InvalidArgumentException|RangeException
+	 * @throws InvalidArgumentException
 	 */
 	public static function setNumericCampaignSetting(
 		$noticeName, $settingName, $settingValue, $max = 1, $min = 0
 	) {
 		if ( $max <= $min ) {
-			throw new RangeException( 'Max must be greater than min.' );
+			throw new InvalidArgumentException( 'Max must be greater than min.' );
 		}
 
 		if ( !is_numeric( $settingValue ) ) {

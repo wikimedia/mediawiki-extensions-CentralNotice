@@ -288,7 +288,7 @@ class CentralNoticeTestFixtures {
 				if ( $bucket_count < 1 ||
 					$bucket_count > $wgNoticeNumberOfBuckets
 				) {
-					throw new RangeException( 'Bucket count out of range.' );
+					throw new DomainException( 'Bucket count out of range.' );
 				}
 
 				Campaign::setNumericCampaignSetting(
@@ -330,7 +330,7 @@ class CentralNoticeTestFixtures {
 				if ( isset( $bannerSpec['bucket'] ) ) {
 					$bucket = $bannerSpec['bucket'];
 					if ( $bucket < 0 || $bucket > $wgNoticeNumberOfBuckets ) {
-						throw new RangeException( 'Bucket out of range' );
+						throw new DomainException( 'Bucket out of range' );
 					}
 
 					Campaign::updateBucket(
