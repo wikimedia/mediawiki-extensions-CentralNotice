@@ -50,6 +50,7 @@
 	"centralnotice-view-logs": "ದಾಖಲೆಗಳನ್ನು ನೋಡಿ",
 	"centralnotice-user": "ಬಳಕೆದಾರ",
 	"centralnotice-action": "ಕ್ರಿಯೆ",
+	"centralnotice-change-summary-heading": "ಸಾರಾಂಶ",
 	"centralnotice-action-created": "ಸೃಷ್ಟಿಸಲ್ಪಟ್ಟಿದೆ",
 	"centralnotice-action-modified": "ಬದಲಾಯಿಸಲಾದ",
 	"centralnotice-action-removed": "ತೆರವುಗೊಳಿಸಿದ",
@@ -62,6 +63,7 @@
 	"centralnotice-all": "ಎಲ್ಲಾ",
 	"centralnotice-user-role-anonymous": "ಅನಾಮಧೇಯ",
 	"centralnotice-banner-class": "ವರ್ಗ",
+	"centralnotice-change-summary-label": "ಸಾರಾಂಶ",
 	"centralnotice-delete-banner": "ಅಳಿಸು",
 	"centralnotice-start-date": "ಆರಂಭದ ದಿನಾಂಕ (UTC)",
 	"centralnotice-end-date": "ಮುಕ್ತಾಯದ ದಿನಾಂಕ (UTC)"
