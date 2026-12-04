@@ -204,7 +204,7 @@
 	"centralnotice-add-new-banner-title": "En neie Banner derbäisetzen",
 	"centralnotice-delete-banner": "Läschen",
 	"centralnotice-delete-banner-title": "{{PLURAL:$1|Banner|Bannere}} läschen",
-	"centralnotice-delete-banner-confirm": "opgepasst: Beim Läsche ginn all Astellungen an all Message geläscht. Dës Aktioun kann net zréckgesat ginn. Iwwerleet op Dir net léiwer d'Funktioun Archivéiere benotze wëllt.",
+	"centralnotice-delete-banner-confirm": "Opgepasst: Beim Läsche ginn all Astellungen an all Messagë geläscht. Dës Aktioun kann net zréckgesat ginn. Iwwerleet, ob Dir net léiwer archivéiere wëllt.",
 	"centralnotice-delete-banner-cancel": "Ofbriechen",
 	"centralnotice-messages-pending-approval": "Sprooche mat Messagen déi elo nach mussen nogekuckt ginn",
 	"centralnotice-devices": "Op dësen Apparate weisen",

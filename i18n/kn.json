@@ -5,7 +5,8 @@
 			"Nayvik",
 			"VASANTH S.N.",
 			"~aanzx",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"centralnotice-enabled": "ಶಕ್ತಗೊಳಿಸಿ",
@@ -24,7 +25,7 @@
 	"centralnotice-day": "ದಿನ",
 	"centralnotice-year": "ವರ್ಷ",
 	"centralnotice-month": "ತಿಂಗಳು",
-	"centralnotice-hours": "ಘಂಟೆ",
+	"centralnotice-hours": "ಗಂಟೆ",
 	"centralnotice-min": "ನಿಮಿಷ",
 	"centralnotice-project-lang": "ಪ್ರಾಜೆಕ್ಟ್ ಭಾಷೆ",
 	"centralnotice-select-all": "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ಮಾಡಿ",
@@ -49,6 +50,7 @@
 	"centralnotice-view-logs": "ದಾಖಲೆಗಳನ್ನು ನೋಡಿ",
 	"centralnotice-user": "ಬಳಕೆದಾರ",
 	"centralnotice-action": "ಕ್ರಿಯೆ",
+	"centralnotice-change-summary-heading": "ಸಾರಾಂಶ",
 	"centralnotice-action-created": "ಸೃಷ್ಟಿಸಲ್ಪಟ್ಟಿದೆ",
 	"centralnotice-action-modified": "ಬದಲಾಯಿಸಲಾದ",
 	"centralnotice-action-removed": "ತೆರವುಗೊಳಿಸಿದ",
@@ -61,6 +63,7 @@
 	"centralnotice-all": "ಎಲ್ಲಾ",
 	"centralnotice-user-role-anonymous": "ಅನಾಮಧೇಯ",
 	"centralnotice-banner-class": "ವರ್ಗ",
+	"centralnotice-change-summary-label": "ಸಾರಾಂಶ",
 	"centralnotice-delete-banner": "ಅಳಿಸು",
 	"centralnotice-start-date": "ಆರಂಭದ ದಿನಾಂಕ (UTC)",
 	"centralnotice-end-date": "ಮುಕ್ತಾಯದ ದಿನಾಂಕ (UTC)"
