@@ -14,6 +14,7 @@
 	"centralnotice-add-notice-cancel-button": "Скасаваць",
 	"centralnotice-translations": "Пераклады",
 	"centralnotice-translate": "Пераклад",
+	"centralnotice-templates": "Банеры",
 	"centralnotice-message": "Паведамленне",
 	"centralnotice-clone-cancel": "Скасаваць",
 	"centralnotice-close-title": "Закрыць",
@@ -24,5 +25,15 @@
 	"centralnotice-all": "Усе",
 	"centralnotice-archive-banner-cancel": "Скасаваць",
 	"centralnotice-archive-campaign-cancel": "Скасаваць",
-	"centralnotice-delete-banner-cancel": "Скасаваць"
+	"centralnotice-delete-banner-cancel": "Скасаваць",
+	"prefs-centralnotice-display-banner-types": "Тыпы адлюстраваных банераў",
+	"centralnotice-campaign-type-advocacy": "Праваабарона",
+	"centralnotice-campaign-type-article-writing": "Напісанне артыкулаў",
+	"centralnotice-campaign-type-event": "Падзея",
+	"centralnotice-campaign-type-fundraising": "Збор сродкаў",
+	"centralnotice-campaign-type-governance": "Кіраванне",
+	"centralnotice-campaign-type-maintenance": "Абслугоўванне",
+	"centralnotice-campaign-type-photography": "Фатаграфія",
+	"centralnotice-campaign-type-special": "Асаблівае",
+	"centralnotice-user-prefs-intro": "Банеры паказваюць аб’явы, якія прадстаўляюць цікавасць для супольнасцей і ўдзельнікаў Вікімедыя.\n\nНіжэй прыведзены параметры, якія дазваляюць кіраваць тыпамі аб’яў, якія вы будзеце бачыць. Некаторыя апавяшчэнні платформы — тыя, якія звязаныя з абслугоўваннем сайта, а таксама асаблівыя паведамленні, якія лічацца неабходнымі для ўсіх удзельнікаў, — будуць паказвацца заўсёды. Для атрымання дадатковай інфармацыі, калі ласка, прачытайце [[metawikimedia:Special:MyLanguage/CentralNotice|дакументацыю на Мета-вікі]]."
 }
