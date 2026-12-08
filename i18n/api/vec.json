@@ -1,0 +1,42 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apierror-centralnotice-cdn-permissions-error": "L'utensa no ła ga el permesso de svodar ła cache del contegnùo dei banner del front-end.",
+	"apierror-centralnotice-cdn-lang-code-error": "Còdaze de ła łengua małformà.",
+	"apierror-centralnotice-cdn-banner-name-error": "Nome del banner małformà.",
+	"apierror-centralnotice-cdn-banner-not-found": "Banner mìa catà",
+	"apihelp-centralnoticeallocations-summary": "Otien łe ałocasion dei banner fornìi da CentralNotice par tuti i tipi de utensa secondo el filtro dei paràmetri.",
+	"apihelp-centralnoticeallocations-extended-description": "Sta ła xe na ciamada soło in JSON.",
+	"apihelp-centralnoticeallocations-param-project": "El projeto de cui otener łe ałocasion.",
+	"apihelp-centralnoticeallocations-param-country": "El paexe su cui filtrar.",
+	"apihelp-centralnoticeallocations-param-language": "Ła łengua su cui filtrar.",
+	"apihelp-centralnoticeallocations-param-anonymous": "El stato de acesso su cui filtrar (true|false).",
+	"apihelp-centralnoticeallocations-param-device": "Nome del dispoxitivo su cui filtrar.",
+	"apihelp-centralnoticeallocations-param-bucket": "El grupo de distribusion su cui filtrar, par nùmaro (0 .. $1, facoltativo).",
+	"apihelp-centralnoticeallocations-example-1": "Mostra cuałche ałocasion",
+	"apihelp-centralnoticecdncacheupdatebanner-summary": "Domanda de cavar el contegnùo del banner conservà inte ła cache CDN (front-end) par łe utense anòneme, par el banner e ła łengua richiesti",
+	"apihelp-centralnoticecdncacheupdatebanner-param-language": "Łengua del contegnùo del banner da cavar da ła cache",
+	"apihelp-centralnoticecdncacheupdatebanner-param-banner": "Nome del banner de cui svodar ła cache del contegnùo",
+	"apihelp-centralnoticecdncacheupdatebanner-example-1": "Svoda ła cache CDN del contegnùo de 'Banner1', par l'ingłeze",
+	"apihelp-centralnoticequerycampaign-summary": "Otien tute łe inpostasion de configurasion de na canpanja.",
+	"apihelp-centralnoticequerycampaign-param-campaign": "Nome de ła canpanja. Separa pì vałori co na \"|\" (bara verticałe).",
+	"apihelp-centralnoticequerycampaign-example-1": "Mostra ła canpanja \"Plea_US\"",
+	"apihelp-centralnoticechoicedata-summary": "Otien i dati nesesari par sieler un banner par un projeto e na łengua specificai",
+	"apihelp-centralnoticechoicedata-param-project": "El projeto de cui otener i dati par ła sełesion del banner.",
+	"apihelp-centralnoticechoicedata-param-language": "Ła łengua de cui otener i dati par ła sełesion del banner.",
+	"apihelp-centralnoticechoicedata-example-1": "Otien i dati par sełesionar un banner par łe utense de ła Wikipedia in ingłeze.",
+	"apihelp-query+centralnoticelogs-summary": "Otien un rejistro dei canbiamenti de configurasion de łe canpagne.",
+	"apihelp-query+centralnoticelogs-param-campaign": "Nome de ła canpanja (facoltativo). Separa pì vałori co na \"|\" (bara verticałe).",
+	"apihelp-query+centralnoticelogs-param-user": "Nome de l'utensa (facoltativo).",
+	"apihelp-query+centralnoticelogs-param-limit": "Nùmaro màsimo de righe da retornar (facoltativo).",
+	"apihelp-query+centralnoticelogs-param-offset": "Scostamento inte l'insieme dei rezultati (facoltativo).",
+	"apihelp-query+centralnoticelogs-param-start": "Ora de inisio de l'intervało (facoltativo).",
+	"apihelp-query+centralnoticelogs-param-end": "Ora de fine de l'intervało (facoltativa).",
+	"apihelp-query+centralnoticelogs-example-1": "Mostra i rejistri",
+	"apihelp-query+centralnoticeactivecampaigns-summary": "Otien na lista de łe canpanje ative al momento co łe date de inisio e fine e i banner asosià.",
+	"apihelp-query+centralnoticeactivecampaigns-param-includefuture": "Includi łe canpanje future abiłitae (oltre a cuełe ative al momento).",
+	"apihelp-query+centralnoticeactivecampaigns-example-1": "Otien na lista de łe canpanje ative al momento co łe date de inisio e fine e i banner asosià."
+}
