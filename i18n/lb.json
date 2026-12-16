@@ -138,7 +138,7 @@
 	"centralnotice-change-summary-heading": "Resümmee",
 	"centralnotice-action-created": "ugeluecht",
 	"centralnotice-action-modified": "geännert",
-	"centralnotice-action-removed": "ewech geholl",
+	"centralnotice-action-removed": "ewechgeholl",
 	"centralnotice-changed": "Vun <span class=\"cn-old-value\">$1</span> op <span class=\"cn-new-value\">$2</span> geännert",
 	"centralnotice-on": "un",
 	"centralnotice-off": "aus",
