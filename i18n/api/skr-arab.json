@@ -1,0 +1,42 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apierror-centralnotice-cdn-permissions-error": "صارف کُوں سامݨے آلے بینر مواد کُوں صاف کرݨ دی اجازت کائنی۔",
+	"apierror-centralnotice-cdn-lang-code-error": "غلط بݨیا ہویا زبان کوڈ۔",
+	"apierror-centralnotice-cdn-banner-name-error": "غلط بݨیا ہویا بینر ناں۔",
+	"apierror-centralnotice-cdn-banner-not-found": "بینر کائنی لبھیا",
+	"apihelp-centralnoticeallocations-summary": "ݙتے گئے پیرامیٹراں دے تحت ساریاں صارف قسماں کیتے CentralNotice ولوں پیش کیتے گئے بینراں دیاں الاٹمنٹاں گھنو۔",
+	"apihelp-centralnoticeallocations-extended-description": "ایہ صرف JSON کال ہے۔",
+	"apihelp-centralnoticeallocations-param-project": "او منصوبہ جیندے تحت الاٹمنٹاں گھنݨیاں ہن۔",
+	"apihelp-centralnoticeallocations-param-country": "او ملک جیندے تے چھانݨا ہے۔",
+	"apihelp-centralnoticeallocations-param-language": "او زبان جیندے تے چھانݨا ہے۔",
+	"apihelp-centralnoticeallocations-param-anonymous": "لاگ ان حیثیت جیندے تے چھانݨا ہے (true|false)۔",
+	"apihelp-centralnoticeallocations-param-device": "ڈیوائس ناں جیندے تے چھانݨا ہے۔",
+	"apihelp-centralnoticeallocations-param-bucket": "او بکٹ جیندے تے چھانݨا ہے، نمبر دے حساب نال (0 .. $1، اختیاری)۔",
+	"apihelp-centralnoticeallocations-example-1": "کجھ الاٹمنٹاں ݙکھاؤ",
+	"apihelp-centralnoticecdncacheupdatebanner-summary": "گمنام صارفاں کیتے، ݙتی گئی زبان اتے بینر کیتے CDN (سامݨے آلے) کیش وچ رکھیے گئے بینر مواد کُوں صاف کرݨ دی درخواست کرو۔",
+	"apihelp-centralnoticecdncacheupdatebanner-param-language": "بینر مواد دی زبان جیڑھا صاف کرݨا ہے",
+	"apihelp-centralnoticecdncacheupdatebanner-param-banner": "اوں بینر دا ناں جیندا مواد صاف کیتا ونڄݨا چاہیدا ہے",
+	"apihelp-centralnoticecdncacheupdatebanner-example-1": "'Banner1' دے مواد کوں CDN کیش توں صاف کرو، انگریزی کیتے",
+	"apihelp-centralnoticequerycampaign-summary": "ہک مہم کیتے ساریاں ترتیبی سیٹنگاں گھنو۔",
+	"apihelp-centralnoticequerycampaign-param-campaign": "مہم دا ناں۔ کئی قدراں کُوں \"|\" (عمودی لکیر) نال وکھ کرو۔",
+	"apihelp-centralnoticequerycampaign-example-1": "مہم \"Plea_US\" ݙکھائو",
+	"apihelp-centralnoticechoicedata-summary": "ݙتے گئے منصوبے اتے زبان کیتے بینر چُݨݨ کیتے درکار ڈیٹا گھنو",
+	"apihelp-centralnoticechoicedata-param-project": "او منصوبہ جیندے کیتے بینر چُݨݨ دا ڈیٹا گھنݨا ہے۔",
+	"apihelp-centralnoticechoicedata-param-language": "او زبان جیندے کیتے بینر چنݨ دا ڈیٹا گھنݨا ہے۔",
+	"apihelp-centralnoticechoicedata-example-1": "انگریزی ویکیپیڈیا ورتݨ آلیاں کیتے بینر چنݨ دا ڈیٹا گھنو۔",
+	"apihelp-query+centralnoticelogs-summary": "مہم دی ترتیب تبدیلیاں دا لاگ گھنو۔",
+	"apihelp-query+centralnoticelogs-param-campaign": "مہم دا ناں (اختیاری)۔ کئی قدراں کوں \"|\" (عمودی لکیر) نال وکھ کرو۔",
+	"apihelp-query+centralnoticelogs-param-user": "ورتݨ آلا ناں (اختیاری)۔",
+	"apihelp-query+centralnoticelogs-param-limit": "واپس کرݨ آلیاں سطراں دی ودھ توں ودھ تعداد (اختیاری)۔",
+	"apihelp-query+centralnoticelogs-param-offset": "نتیجے سیٹ وچ آف سیٹ (اختیاری)۔",
+	"apihelp-query+centralnoticelogs-param-start": "حد دے شروع دا ویلا (اختیاری)۔",
+	"apihelp-query+centralnoticelogs-param-end": "حد دے ختم تھیوݨ دا ویلا (اختیاری)۔",
+	"apihelp-query+centralnoticelogs-example-1": "لاگ ݙکھائو",
+	"apihelp-query+centralnoticeactivecampaigns-summary": "ہݨ سرگرم مہماں دی فہرست شروع تے ختم دیاں تاریخاں تے جڑے بینراں نال گھنو۔",
+	"apihelp-query+centralnoticeactivecampaigns-param-includefuture": "فعال مستقبل دیاں مہماں شامل کرو (ہݨ سرگرم مہماں دے نال نال)۔",
+	"apihelp-query+centralnoticeactivecampaigns-example-1": "ہݨ سرگرم مہماں دی فہرست شروع تے ختم دیاں تاریخاں تے جڑے بینراں نال گھنو۔"
+}
