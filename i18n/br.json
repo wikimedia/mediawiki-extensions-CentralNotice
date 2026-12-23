@@ -6,7 +6,8 @@
 			"Gwendal",
 			"Gwenn-Ael",
 			"Huñvreüs",
-			"Y-M D"
+			"Y-M D",
+			"Ar choler"
 		]
 	},
 	"centralnotice": "Melestradurezh an alioù kreiz",
@@ -66,7 +67,7 @@
 	"centralnotice-min": "Munutenn",
 	"centralnotice-project-lang": "Yezh ar raktres",
 	"centralnotice-select-all": "Diuzañ pep tra",
-	"centralnotice-remove-all": "Lemel pep tra",
+	"centralnotice-remove-all": "Dilemel an holl",
 	"centralnotice-items-selected": "$1 {{PLURAL:$1|elfenn}} diuzet",
 	"centralnotice-project-name": "Anv ar raktres",
 	"centralnotice-assigned-templates": "Patromoù deverket",
