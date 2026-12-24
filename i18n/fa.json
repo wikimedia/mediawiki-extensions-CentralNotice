@@ -201,7 +201,7 @@
 	"centralnotice-controller_mixin": "ترکیب‌های کنترل‌کننده‌ها",
 	"centralnotice-category": "ردهٔ تبلیغات",
 	"centralnotice-banner-content": "محتوای اعلان",
-	"centralnotice-banner-content-changed": "تغییر یافته",
+	"centralnotice-banner-content-changed": "تغییریافته",
 	"centralnotice-filters": "پالایه‌های سیاهه",
 	"centralnotice-damaged-log": "$1-(سیاههٔ خراب)",
 	"centralnotice-date": "تاریخ",
@@ -296,5 +296,6 @@
 	"centralnotice-campaign-type-maintenance": "نگهداری",
 	"centralnotice-campaign-type-photography": "عکاسی",
 	"centralnotice-campaign-type-special": "ویژه",
-	"centralnotice-user-prefs-intro": "بنرها، اعلان‌های مرتبط با جوامع و کاربران ویکی‌مدیا را نمایش می‌دهند.\n\nدر زیر گزینه‌هایی وجود دارد که به شما امکان مدیریت انواع آگهی‌هایی که ترجیح می‌دهید ببینید را می‌دهد. اعلان‌های مهم پلت‌فرم، مانند آن‌هایی که مربوط به نگهداری وبگاه هستند و اعلان‌های ویژه که برای همهٔ کاربران ضروری تلقی می‌شوند، همیشه نمایش داده خواهند شد. برای اطلاعات بیشتر، لطفاً [[metawikimedia:Special:MyLanguage/CentralNotice|مستندات موجود در فراویکی]] را مطالعه کنید."
+	"centralnotice-user-prefs-intro": "بنرها، اعلان‌های مرتبط با جوامع و کاربران ویکی‌مدیا را نمایش می‌دهند.\n\nدر زیر گزینه‌هایی وجود دارد که به شما امکان مدیریت انواع آگهی‌هایی که ترجیح می‌دهید ببینید را می‌دهد. اعلان‌های مهم پلت‌فرم، مانند آن‌هایی که مربوط به نگهداری وبگاه هستند و اعلان‌های ویژه که برای همهٔ کاربران ضروری تلقی می‌شوند، همیشه نمایش داده خواهند شد. برای اطلاعات بیشتر، لطفاً [[metawikimedia:Special:MyLanguage/CentralNotice|مستندات موجود در فراویکی]] را مطالعه کنید.",
+	"centralnotice-user-edit-count-max-edits": "بیشینهٔ ویرایش‌ها"
 }
