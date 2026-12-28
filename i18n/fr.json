@@ -6,6 +6,7 @@
 			"Crochet.david",
 			"Envlh",
 			"Erkethan",
+			"Escargot bleu",
 			"Gomoko",
 			"Grondin",
 			"Hashar",
@@ -369,5 +370,11 @@
 	"centralnotice-blackout-help": "Heures pendant lesquelles aucune bannière de cette campagne ne sera affichée. L’heure de début peut être après l’heure de fin, cela signifie que la période de coupure inclut minuit.",
 	"centralnotice-blackout-start-time": "Heure de début de la coupure",
 	"centralnotice-blackout-time-help": "Utilisez le format 24 heures HH:MM, par exemple 18:30.",
-	"centralnotice-blackout-end-time": "Heure de fin de la coupure"
+	"centralnotice-blackout-end-time": "Heure de fin de la coupure",
+	"centralnotice-user-edit-count": "Cibler les utilisateurs selon leur nombre de modifications",
+	"centralnotice-user-edit-count-help": "Définissez un nombre minimum et/ou maximum de modifications qu'un utilisateur doit avoir effectué pour que cette campagne lui soit affichée.",
+	"centralnotice-user-edit-count-min-edits": "Minimum de modifications",
+	"centralnotice-user-edit-count-min-edits-help": "Seuls les utilisateurs ayant effectué au moins ce nombre de modifications verront cette campagne.",
+	"centralnotice-user-edit-count-max-edits": "Maximum de modifications",
+	"centralnotice-user-edit-count-max-edits-help": "Seuls les utilisateurs ayant effectué au maximum ce nombre de modifications verront cette campagne."
 }
