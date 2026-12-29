@@ -5,7 +5,8 @@
 			"Jeeputer",
 			"Ladsgroup",
 			"Mehran",
-			"Reza1615"
+			"Reza1615",
+			"LProfo"
 		]
 	},
 	"apierror-centralnotice-cdn-banner-not-found": "بنر پیدا نشد",
@@ -15,6 +16,7 @@
 	"apihelp-centralnoticeallocations-param-device": "نام دستگاه برای فیلترکردن",
 	"apihelp-centralnoticecdncacheupdatebanner-summary": "درخواست پاک‌سازی محتوای بنر ذخیره‌شده در حافظۀ نهان CDN (پیشانه) برای کاربران ناشناس، برای بنر و زبان مورد درخواست",
 	"apihelp-query+centralnoticelogs-param-user": "نام کاربری (اختیاری)",
+	"apihelp-query+centralnoticelogs-param-limit": "بیشینهٔ ردیف‌هایی که باید برگردانده شوند (اختیاری).",
 	"apihelp-query+centralnoticelogs-param-start": "زمان شروع باز (اختیاری)",
 	"apihelp-query+centralnoticelogs-param-end": "زمان پایان بازه (اختیاری)",
 	"apihelp-query+centralnoticelogs-example-1": "نمایش سیاهه‌ها"
