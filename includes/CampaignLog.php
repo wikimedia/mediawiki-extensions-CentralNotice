@@ -45,7 +45,7 @@ class CampaignLog {
 	}
 
 	/**
-	 * TODO: Use in {@see LogPager}
+	 * TODO: Use in {@see \MediaWiki\Logging\Pager\LogPager}
 	 * @return array<string,array>
 	 */
 	public function changes() {
